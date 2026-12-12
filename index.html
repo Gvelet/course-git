@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git — мой первый проект</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Git<span>.learn</span></div>
+            <nav class="nav">
+                <a href="#about">О Git</a>
+                <a href="#commands">Команды</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Git — это просто</h1>
+            <p class="hero-subtitle">
+                Учебный проект, на котором мы шаг за шагом осваиваем контроль версий:
+                от первого коммита до Pull Request.
+            </p>
+            <button class="btn" id="hero-btn">Начать обучение</button>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <h2>Что такое Git?</h2>
+            <p>
+                Git — распределённая система контроля версий. Она хранит историю
+                изменений проекта, позволяет возвращаться к любой сохранённой
+                версии и работать над одним проектом всей командой, не затирая
+                чужие правки.
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <h3>История</h3>
+                    <p>Каждое изменение сохраняется и доступно в любой момент.</p>
+                </div>
+                <div class="card">
+                    <h3>Ветки</h3>
+                    <p>Работай над задачей отдельно, не ломая основной код.</p>
+                </div>
+                <div class="card">
+                    <h3>Команда</h3>
+                    <p>Несколько человек могут работать над проектом одновременно.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="commands">
+        <div class="container">
+            <h2>Базовые команды</h2>
+            <p>Эти команды мы разберём в курсе на практике:</p>
+            <ul class="command-list">
+                <li><code>git init</code> — создать репозиторий</li>
+                <li><code>git add</code> — добавить файлы в индекс</li>
+                <li><code>git commit</code> — сохранить снимок проекта</li>
+                <li><code>git push</code> — отправить изменения на GitHub</li>
+                <li><code>git pull</code> — забрать свежие изменения</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section" id="workflow">
+        <div class="container">
+            <h2>Как выглядит работа с Git</h2>
+            <ol class="workflow-list">
+                <li>Забрать свежие изменения из общего репозитория</li>
+                <li>Создать отдельную ветку под задачу</li>
+                <li>Работать и сохранять изменения коммитами</li>
+                <li>Отправить ветку на GitHub</li>
+                <li>Открыть Pull Request и пройти ревью</li>
+                <li>Влить изменения в основную ветку</li>
+            </ol>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <p>Учебный проект по Git. Сделано шаг за шагом в курсе.</p>
+            <p class="footer-small">© 2024 Git.learn — версия 0.1</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
